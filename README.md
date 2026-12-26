@@ -1,6 +1,6 @@
 # QueryPilot: an autonomous AI data analyst
 
-[![CI](https://github.com/Rusheekb/ai-agent-project/actions/workflows/ci.yml/badge.svg)](https://github.com/Rusheekb/ai-agent-project/actions/workflows/ci.yml)
+[![CI](https://github.com/Rusheekb/QueryPilot-AI-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Rusheekb/QueryPilot-AI-agent/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -95,8 +95,8 @@ Each layer has its own tests in [`tests/test_database.py`](tests/test_database.p
 You need Python 3.11+ and an [Anthropic API key](https://console.anthropic.com/).
 
 ```bash
-git clone https://github.com/Rusheekb/ai-agent-project.git
-cd ai-agent-project
+git clone https://github.com/Rusheekb/QueryPilot-AI-agent.git
+cd QueryPilot-AI-agent
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 
